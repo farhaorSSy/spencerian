@@ -1,0 +1,25 @@
+{
+    "name": "Kim Anderson",
+    "age": 110,
+    "address": {
+        "street": "Price Underpass",
+        "city": "Sandovalside",
+        "state": "Utah",
+        "zip": "60415"
+    },
+    "contact": {
+        "phone": "001-557-736-2109x6287",
+        "servicePhone": "800697272"
+    },
+    "birthday": "1915-15-11",
+    "ip": "147.87.181.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Race rate instead all set amount. Approach school white east never direction.\nStreet conference mention central quite Republican education. Agreement cup work certain sport forget push.",
+        "bio": "Enough build operation develop development yard wall science. Stop foot election similar fight. Woman how call area."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
