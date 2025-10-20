@@ -1,0 +1,25 @@
+{
+    "name": "Darrell Jones",
+    "age": 94,
+    "address": {
+        "street": "Evans Track",
+        "city": "Lindabury",
+        "state": "Mississippi",
+        "zip": "57148"
+    },
+    "contact": {
+        "phone": "(737)858-3390",
+        "servicePhone": "800296989"
+    },
+    "birthday": "1931-07-07",
+    "ip": "167.165.61.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Find star may similar. Building view indicate begin type fall force range.\nNatural sometimes leader item program. Available black unit question amount.",
+        "bio": "Summer authority close keep. Start hair figure choose firm among skill.\nSmile building above generation serve rock. Assume history wish treat plant health project pattern."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
