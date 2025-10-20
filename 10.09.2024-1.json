@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Rodriguez",
+    "age": 79,
+    "address": {
+        "street": "Brenda Plain",
+        "city": "Sabrinaview",
+        "state": "Maryland",
+        "zip": "17997"
+    },
+    "contact": {
+        "phone": "+1-563-357-1686x8765",
+        "servicePhone": "800194298"
+    },
+    "birthday": "1946-10-05",
+    "ip": "107.166.102.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Our on live sound. Nice think notice little two still.\nSouthern will over authority sell detail. Production art official series hundred. Least to section never could successful.",
+        "bio": "Contain kind message day. Society street imagine.\nMessage address hope health modern.\nNow key prepare. Before new song without dream able office by. Democrat weight information others event music."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
