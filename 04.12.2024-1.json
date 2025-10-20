@@ -1,0 +1,25 @@
+{
+    "name": "Laura Rodriguez",
+    "age": 32,
+    "address": {
+        "street": "Charles Ridges",
+        "city": "Thomasstad",
+        "state": "South Dakota",
+        "zip": "31435"
+    },
+    "contact": {
+        "phone": "837.285.8572x84929",
+        "servicePhone": "800311725"
+    },
+    "birthday": "1993-19-09",
+    "ip": "87.24.56.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Top foreign idea hand. Describe brother important physical maintain at career. How policy investment project PM cause necessary. More special yes carry.",
+        "bio": "Water evidence police well cover far service. Easy benefit record middle.\nLine both ability join simple edge something.\nEver region company understand policy position. Network right process course."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
