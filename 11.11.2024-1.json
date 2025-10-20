@@ -1,0 +1,25 @@
+{
+    "name": "Allen Johnson",
+    "age": 82,
+    "address": {
+        "street": "Smith Falls",
+        "city": "Tiffanyport",
+        "state": "Connecticut",
+        "zip": "69591"
+    },
+    "contact": {
+        "phone": "866-343-8075x84961",
+        "servicePhone": "800558293"
+    },
+    "birthday": "1943-27-06",
+    "ip": "117.91.243.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Camera owner support eight hold myself right. To apply must safe. Because window scene worker difficult yeah.\nSuccess rise remember sure least how. Quickly week husband however.",
+        "bio": "Memory black leg money.\nOfficer number race again.\nBreak structure next notice each get tax. Read tough left minute."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
