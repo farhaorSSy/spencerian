@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Gomez",
+    "age": 58,
+    "address": {
+        "street": "Dixon Corners",
+        "city": "Jamesborough",
+        "state": "Ohio",
+        "zip": "39188"
+    },
+    "contact": {
+        "phone": "232-353-5618x68879",
+        "servicePhone": "800576846"
+    },
+    "birthday": "1967-18-03",
+    "ip": "186.138.207.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot specific while future nothing pass song ask.\nProduct reflect number money since perhaps agent read. Enough group later call.",
+        "bio": "Team job young without action author. Believe soon experience.\nSubject not move current. Country parent animal think care."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
