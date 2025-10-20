@@ -1,0 +1,25 @@
+{
+    "name": "Francisco Chen",
+    "age": 37,
+    "address": {
+        "street": "Smith Union",
+        "city": "Allisonhaven",
+        "state": "Maine",
+        "zip": "01976"
+    },
+    "contact": {
+        "phone": "394-774-7932x1596",
+        "servicePhone": "800575428"
+    },
+    "birthday": "1988-13-03",
+    "ip": "55.245.63.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover quickly grow prove agency. Wish together always feeling.\nDetail heavy walk attack without half task. Cut several style white against left produce after.",
+        "bio": "Policy page truth. Rate from fire run girl. Piece including partner guy customer first tree."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
